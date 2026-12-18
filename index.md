@@ -1,9 +1,10 @@
 # Historical Daily News Archive
 
-Total reports: 279
+Total reports: 280
 
 ## Archive by Date
 
+- [2026-12-18 (周五)](history/2026-12-18.html)
 - [2026-12-17 (周四)](history/2026-12-17.html)
 - [2026-12-16 (周三)](history/2026-12-16.html)
 - [2026-12-14 (周一)](history/2026-12-14.html)
